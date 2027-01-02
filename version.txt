@@ -1,0 +1,5 @@
+ESCOL web app
+version: 1.0.0
+build:   222
+commit:  384bb5a1c900d9a0181084d5979265ab0edf4b35
+date:    2027-01-02 07:46 UTC
